@@ -1,195 +1,189 @@
+# 📊 Banking Customer Churn Analysis
 
-# 🏦 Bank Customer Churn Analysis
+### Business Analytics | Customer Retention | Financial Analytics
 
-### Exploratory Data Analysis | Python | Pandas | Seaborn
+An exploratory data analysis project focused on understanding customer attrition in the banking industry and identifying patterns that can support customer retention strategies.
 
-An exploratory data analysis project focused on understanding customer churn in the banking sector.
+## 🎯 Business Problem
 
-The project investigates demographic, financial, and customer engagement characteristics associated with customer attrition.
+Customer churn represents a significant challenge for financial institutions, affecting revenue, profitability and long-term customer relationships.
 
----
+This project explores customer characteristics and behavioral patterns associated with attrition.
 
-## 📌 Project Overview
+## 💡 Business Objectives
 
-Customer retention is an important challenge for financial institutions.
+- Calculate the overall customer churn rate.
+- Identify customer segments with higher attrition rates.
+- Analyze customer engagement and product relationships.
+- Compare churn behavior across countries.
+- Generate insights to support customer retention strategies.
 
-Understanding the characteristics of customers who leave a bank can support the development of more targeted retention strategies.
+## 📊 Key Findings
 
-This project uses Python to explore a banking churn dataset, visualize customer behavior, and identify patterns associated with attrition.
+| Indicator | Result |
+|---|---|
+| Overall churn rate | 20.37% |
+| Customer retention rate | 79.63% |
+| Customer engagement | Higher churn among inactive customers |
+| Age | Higher attrition among older customers |
+| Geographic analysis | Germany presents the highest churn rate in the dataset |
 
-## 🎯 Objectives
+## 📈 Data Visualizations
 
-- Analyze the overall customer churn rate.
-- Explore demographic and financial characteristics.
-- Compare churn rates across customer segments.
-- Investigate relationships between engagement and churn.
-- Translate analytical findings into potential business actions.
+### Customer Churn Distribution
 
----
+Analysis of customers who remained with or left the bank.
 
-## 🛠️ Technologies
+### Customer Demographics
 
-- Python
-- Pandas
-- NumPy
-- Matplotlib
-- Seaborn
-- Google Colab
+Exploration of age and estimated salary by churn status.
 
----
+### Customer Engagement
 
-## 📊 Exploratory Data Analysis
+Comparison of churn behavior between active and inactive customers.
 
-### 1. Customer Churn Distribution
+### Product Analysis
 
-The dataset presents an overall churn rate of approximately **20.37%**, as reported in the analysis.
+Analysis of the relationship between product ownership and customer attrition.
 
-This means that roughly one in five customers in the dataset is classified as having left the bank.
+### Geographic Analysis
 
-**Target variable:**
-- 0 = Retained customer
-- 1 = Churned customer
+Comparison of churn rates across Germany, Spain and France.
 
-![Customer Churn Distribution](image/1.png)
+## 🛠️ Technology Stack
 
-### 2. Customer Activity and Churn
+| Technology | Purpose |
+|---|---|
+| Python | Analytical programming |
+| Pandas | Data processing and aggregation |
+| NumPy | Numerical analysis |
+| Matplotlib | Data visualization |
+| Seaborn | Statistical visualization |
+| Google Colab | Development environment |
+| GitHub | Version control |
 
-Customer engagement is an important dimension of retention analysis.
+## 🏗️ Analytical Workflow
 
-The visualization compares churn behavior between active and inactive customers.
+Banking Dataset
+→ Data Exploration
+→ Customer Segmentation
+→ KPI Calculation
+→ Data Visualization
+→ Business Insights
 
-**Active Member:**
-- 0 = Inactive customer
-- 1 = Active customer
+## 📂 Dataset Features
 
-![Churn by Active Membership](image/2.png)
+- Customer ID
+- Credit score
+- Country
+- Gender
+- Age
+- Customer tenure
+- Account balance
+- Number of banking products
+- Credit card ownership
+- Active membership
+- Estimated salary
+- Churn status
 
-The analysis suggests an association between inactivity and customer churn.
+## 💼 Business Recommendations
 
-### 3. Number of Products and Churn
+Based on the exploratory analysis, financial institutions could investigate the following retention initiatives:
 
-This analysis explores how churn varies according to the number of banking products held by customers.
+- Proactive engagement with inactive customers.
+- Personalized retention campaigns.
+- Monitoring customer product relationships.
+- Geographic segmentation of retention strategies.
+- Development of customer attrition monitoring indicators.
 
-![Churn by Number of Products](image/3.png)
+## ⚠️ Analytical Limitations
 
-Differences across product segments may help identify groups requiring further investigation.
-
-### 4. Estimated Salary and Churn
-
-This visualization compares estimated salary distributions between retained and churned customers.
-
-![Estimated Salary by Churn Status](image/4.png)
-
-The objective is to explore whether salary distributions differ across churn groups.
-
-### 5. Geographic Analysis
-
-Churn rates were also calculated by country.
-
-The analysis reports the following ranking:
-
-1. Germany
-2. Spain
-3. France
-
-These differences should be interpreted within the characteristics and limitations of the dataset.
-
----
-
-## 🧮 Analytical Methods
-
-The project uses:
-
-- Data loading and inspection
-- Exploratory Data Analysis (EDA)
-- Grouping and aggregation
-- Churn rate calculations
-- Customer segmentation
-- Distribution comparisons
-- Data visualization
-
-### Example: Overall Churn Rate
-
-```python
-churn_rate = df["churn"].mean()
-
-print(f"Churn rate: {churn_rate:.2%}")
-```
-
-### Example: Churn by Customer Segment
-
-```python
-churn_by_country = (
-    df.groupby("country")["churn"]
-    .mean()
-    .sort_values(ascending=False)
-)
-
-churn_by_activity = (
-    df.groupby("active_member")["churn"]
-    .mean()
-)
-
-churn_by_products = (
-    df.groupby("products_number")["churn"]
-    .mean()
-)
-```
-
----
-
-## 💡 Key Findings
-
-According to the exploratory analysis:
-
-- The overall churn rate is approximately 20.37%.
-- Inactive customers show a greater tendency to churn.
-- Older customers appear more frequently among churned customers.
-- Germany presents the highest churn rate among the countries analyzed.
-- Churn behavior differs according to the number of banking products held.
-
-These findings describe associations observed in the dataset and do not establish causal relationships.
-
----
-
-## 💼 Business Implications
-
-The analysis suggests potential opportunities for banking institutions to:
-
-- Monitor customer engagement.
-- Investigate segments with higher churn rates.
-- Develop targeted retention initiatives.
-- Evaluate customer relationships across product categories.
-- Support retention decisions with data.
-
-These are possible applications of the analysis, not validated outcomes of implemented retention strategies.
-
----
-
-## ⚠️ Limitations
-
-This project is exploratory and does not establish causal relationships.
-
-The results depend on the dataset's characteristics, quality, and representativeness.
-
-No predictive model performance or business impact has been validated in this analysis.
-
-The dataset source and usage conditions should be documented before treating the results as representative of a real banking population.
-
----
+- Results are specific to the dataset analyzed.
+- Statistical associations do not establish causation.
+- The analysis does not represent the entire banking industry.
+- Predictive machine learning models have not yet been implemented.
+
+## 🗺️ Future Improvements
+
+- [ ] Predictive churn modeling
+- [ ] Logistic regression
+- [ ] Model evaluation and validation
+- [ ] Customer risk segmentation
+- [ ] Interactive Streamlit dashboard
+- [ ] Automated analytical reporting
+
+## 🎓 Professional Competencies
+
+- Business Analytics
+- Financial Analytics
+- Exploratory Data Analysis
+- Customer Retention
+- Customer Segmentation
+- KPI Development
+- Statistical Visualization
+- Data-Driven Decision Making
 
 ## 👨‍💻 Author
 
-**Thales Farias**
+**Thales Freire Farias**
 
-Financial Services | Data Analytics | Business Intelligence
+Business Analytics | Process Automation | Business Intelligence
 
-📍 São Paulo, Brazil
+MBA in Software Engineering — USP
 
-💼 [LinkedIn](https://www.linkedin.com/in/thalesfreirefarias/)
+[LinkedIn](https://www.linkedin.com/in/thalesfreirefarias/)
 
-🐙 [GitHub](https://github.com/thalesfreirefarias)
+[GitHub](https://github.com/thalesfreirefarias)
 
 ---
 
-*Exploring banking data to transform customer behavior into actionable business insights.*
+## 💻 How to Run the Project
+
+### Step 1 — Open Google Colab
+
+https://colab.research.google.com/
+
+### Step 2 — Download the project files
+
+Download the notebook:
+
+analise_de_churn_de_clientes_bancarios.ipynb
+
+Download the dataset:
+
+Bank Customer Churn Prediction.csv
+
+### Step 3 — Open the notebook
+
+Upload the .ipynb file to Google Colab.
+
+### Step 4 — Upload the dataset
+
+Upload the CSV file using the Google Colab file manager.
+
+### Step 5 — Import the libraries
+
+```python
+import pandas as pd
+import numpy as np
+import matplotlib.pyplot as plt
+import seaborn as sns
+```
+
+### Step 6 — Load the dataset
+
+```python
+df = pd.read_csv("Bank Customer Churn Prediction.csv")
+df.head()
+```
+
+### Step 7 — Calculate the churn rate
+
+```python
+churn_rate = df["churn"].mean()
+print(f"Churn rate: {churn_rate:.2%}")
+```
+
+### Step 8 — Run the analysis
+
+Execute the remaining notebook cells in sequence to generate the charts and analytical results.
